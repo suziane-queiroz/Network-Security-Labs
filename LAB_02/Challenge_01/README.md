@@ -6,6 +6,28 @@ Challenge 1 file: capture-5.pcap - Who is behind the NAT?
 
 Technique: TCP SYN Signature (p0f-style)
 
+### Analysis Logic (Pseudocode)
+```text
+INPUT: PCAP file
+
+admin = FIND HTTP POST to "/admin/login"
+reference_SYN = FIND initial SYN of admin TCP stream
+
+fingerprint = EXTRACT TCP SYN characteristics
+
+FOR each TCP SYN packet:
+    IF packet matches fingerprint:
+        SAVE TCP stream ID
+
+FOR each selected HTTP request:
+    EXTRACT X-Trace fragment
+
+SORT fragments by fragment index
+flag = CONCATENATE fragments
+
+OUTPUT: flag
+```
+  
 ## Wireshark Display Filters
 
 ### 1. Identify the Administrator's Login
