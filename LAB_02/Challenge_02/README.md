@@ -6,6 +6,25 @@ Challenge 2 file: capture-5.pcap - Which app is calling home?
 
 Technique: TLS Fingerprinting (JA4)
 
+### Analysis Logic (Pseudocode)
+```text
+INPUT: PCAP file
+
+FOR each TLS ClientHello packet:
+    IF SNI contains "syncbridge.example":
+        reference_JA4 = packet.JA4
+
+FOR each TLS ClientHello packet:
+    IF packet.JA4 == reference_JA4:
+        EXTRACT SNI prefix
+        SAVE prefix and packet number
+
+SORT prefixes by packet number
+flag = CONCATENATE prefixes
+
+OUTPUT: flag
+```
+
 ### 1. Identify TLS ClientHello Packets - Wireshark
 
 Display all TLS ClientHello messages in the capture.
