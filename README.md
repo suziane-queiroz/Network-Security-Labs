@@ -28,3 +28,14 @@ Wireless network security analysis using **Wireshark** and **Python**.
 - **Challenge 2 – Key reinstallation:** Analysis of WPA2 handshake retransmissions and packet number (PN) reuse, using known-plaintext analysis and XOR operations to recover credentials.
 
 The `LAB_03` folder contains two challenges, each organized in a separate directory, with the relevant capture files, Python scripts, and Markdown documentation (`README.md`).
+
+## Lab 04 – Bluetooth Low Energy (BLE) Security
+
+Bluetooth Low Energy security analysis using **Wireshark, Python, Scapy, and WireGuard**.
+
+- **Challenge 1 – GATT Log:** Analysis of unencrypted BLE notifications, removal of duplicate fragments, and reconstruction of the original sensor log.
+- **Challenge 2 – Smart Lock:** Analysis of BLE application-layer security, XOR operations, CRC-32, frame structure, and TCP communication with a simulated smart lock.
+
+The `LAB_04` folder contains two challenges, each organized in a separate directory, with Python scripts and Markdown documentation (`README.md`).
+
+Both challenges include the methodology, pseudocode, Python implementation, results, and security observations.
