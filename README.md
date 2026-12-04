@@ -6,6 +6,8 @@ Laboratory exercises and practical activities completed during the Network Secur
 
 Python implementations developed for five challenges involving **TCP servers, HTTP APIs, HTTPS/TLS, HTTP/3 (QUIC), and Tor Onion services**.
 
+All five challenges were completed using the temporary VPN provided for the university laboratory, which was valid for two hours, before the platform was updated.
+
 ## Lab 02 – Network Fingerprinting
 
 Network traffic analysis using **Wireshark** and **TShark**.
